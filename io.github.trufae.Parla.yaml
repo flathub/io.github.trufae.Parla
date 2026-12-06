@@ -36,8 +36,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/trufae/parla.git
-        tag: 0.10.10
-        commit: a103c85d3c57b8ddf2b76d913ede9d9eb3d55373
+        tag: 0.11.0
+        commit: 2e2d8948c36e1273325a3233ae85cf526d5a691b
         x-checker-data:
           type: json
           url: https://api.github.com/repos/trufae/parla/releases/latest
